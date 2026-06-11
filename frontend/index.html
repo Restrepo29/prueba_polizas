@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Pólizas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="center">
+    <h1>Gestión de Pólizas</h1>
+    
+    <div class="filter-container">
+        <label>Filtrar por estado: </label>
+        <input type="text" id="inputEstado" placeholder="vigente, por_vencer, vencida, renovada">
+        <button id="btnFiltrar">Filtrar</button>
+
+   
+        
+        <button id="btnLimpiar">Limpiar</button>
+    </div>
+
+    <table class="table" >
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>ID Cliente</th>
+                <th>Fecha_Inicio</th>
+                <th>Tipo</th>
+                <th>Fecha_Vencimiento</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tbodyResultado">
+          <div  class="gestion-form " ></div>
+            <!-- Los datos se mostrarán aquí -->
+            </div>
+        </tbody>
+    </table>
+    </div>
+    <script src="js/formulario.js"></script>
+</body>
+</html>

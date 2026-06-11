@@ -1,0 +1,198 @@
+/* Centrar el formulario */
+.center {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    margin-top: 100px;
+}
+
+h1{
+    text-align: center;
+}
+
+
+
+select:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+/* Estilos para la tabla de pólizas */
+table {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #af2020;
+}
+
+table thead {
+    background-color: #4a90e2;
+    color: white;
+}
+
+table th {
+    padding: 8px;
+    text-align: center;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 14px;
+    
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #d8bfbf;
+  
+}
+
+table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Estilos para inputs */
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    padding: 8px 12px;
+    border: 1px solid #cfbbbb;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+/* Estilos para botones */
+button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 400;
+    transition: background-color 0.3s, transform 0.5;
+    margin: 3px;
+}
+
+/* button:hover {
+    transform: translateY(-1px);
+} */
+
+ button:active {
+    transform: translateY(0);
+} 
+
+/* Estilos específicos para botones de acción */
+button[onclick*="habilitarEdicion"] {
+    background-color: #4a90e2;
+    color: white;
+}
+
+button[onclick*="habilitarEdicion"]:hover {
+    background-color: #357abd;
+}
+
+button[onclick*="toggleGestion"] {
+    background-color: #28a745;
+    color: white;
+}
+
+button[onclick*="toggleGestion"]:hover {
+    background-color: #218838;
+}
+
+button[onclick*="guardarEdicion"] {
+    background-color: #ffc107;
+    color: #333;
+}
+
+button[onclick*="guardarEdicion"]:hover {
+    background-color: #e0a800;
+}
+
+button[onclick*="guardarGestion"] {
+    background-color: #28a745;
+    color: white;
+}
+
+button[onclick*="guardarGestion"]:hover {
+    background-color: #218838;
+}
+
+/* Estilos para el formulario de gestión */
+.gestion-form {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.gestion-form label {
+    display: inline-block;
+    margin: 5px 10px 5px 0;
+    font-weight: 500;
+    color: #333;
+}
+
+.gestion-form select,
+.gestion-form input,
+.gestion-form textarea {
+    margin: 5px 0;
+}
+
+/* Contenedor de filtros */
+.filter-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.filter-container input {
+    flex: 1;
+    max-width: 300px;
+}
+
+.filter-container button {
+    margin: 0 5px;
+}
+
+#btnFiltrar {
+    background-color: #4a90e2;
+    color: white;
+}
+
+#btnFiltrar:hover {
+    background-color: #357abd;
+}
+
+#btnLimpiar {
+    background-color: #6c757d;
+    color: white;
+}
+
+#btnLimpiar:hover {
+    background-color: #5a6268;
+}
